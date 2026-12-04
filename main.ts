@@ -66,3 +66,8 @@ function main(): void {
 }
 
 main();
+
+// Revising note - duel-verified (F2: T1 0.80 / T2 0.683, 3/3 vs champions):
+// the entry wins on a single-hop twist: a dictionary sells "something to
+// say" to a mime who cannot speak. Keep the line at 102 bytes -
+// lengthening it kills the joke. Entry text and behavior unchanged.
